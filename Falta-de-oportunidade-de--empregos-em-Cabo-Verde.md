@@ -2,8 +2,18 @@ Descrição: Cabo Verde enfrenta problemas significativos relacionados á falta 
 
 ANÁLISE: impacto na qualidade de vida: A falta de oportunidades de empregos deficiente pode afetar o desenvolvimento econômico da cidade. A falta de oportunidades pode levar a  uma população jovem migrante e a um crescimento estagnado.
 
-SOLUÇÃO: Investimentos em melhorias á cidade, como, trazer lojas novas, bancos, mais opções de escritórios de contabilidade entre outros. investir não só em café, mas também no crescimento da região de cabo verde. 
+SOLUÇÃO: fomentar a cultura empreendedora da cidade, como também nas escolas da região. Então, o principal objetivo ao integrar o empreendedorismo no ambiente escolar é formar cidadãos autônomos, capazes de identificar oportunidades, tomar decisões conscientes e enfrentar desafios com resiliência. 
+    Além disso, busca-se criar uma cultura que valorize a inovação, a ética e o trabalho em equipe, essenciais para o sucesso em qualquer empreendimento.
+Nesse contexto, o empreendedorismo nas escolas emerge como uma ferramenta poderosa para capacitar estudantes. Não apenas como futuros [empreendedores] mas também como profissionais versáteis e adaptáveis. 
 
+Os seus principais objetivos são:
+Criar uma cultura que valorize a inovação.
+Estimular a criatividade e a resolução de problemas.
+Desenvolver a autonomia e a autoconfiança.
+Promover o trabalho em equipe e a colaboração.
+Incentivar a proatividade e a iniciativa.
+Preparar os alunos para o mercado de trabalho.
+Formar cidadãos críticos, éticos e atuantes na sociedade.
 
 
 
