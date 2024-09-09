@@ -18,7 +18,7 @@ Formar cidadãos críticos, éticos e atuantes na sociedade.
 |       ID      |  Descrição           |     entrada    | saída  | pré-condição
 | ------------- | -------------        | ------------- | ------------- |------------- |
 | FR-01  | cadastro do usuário  | nome, email ,senha  | conta de usuário criada  |  o sistema deve estar online 
-| FR-01  |introdução do site  | cadastro feito  |navegação pela página | pesquisa pelo site 
+| FR-02  |introdução do site  | cadastro feito  |navegação pela página | pesquisa pelo site 
 
 não funcionais 
 
